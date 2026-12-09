@@ -236,7 +236,7 @@ class PaViewModel(app: Application) : AndroidViewModel(app) {
         volume = readVolume()
     }
 
-    fun setVolume(v: Float) {
+    fun changeVolume(v: Float) {
         volume = v
         try {
             audioManager.setStreamVolume(AudioManager.STREAM_MUSIC, (v * maxVolume()).roundToInt(), 0)
