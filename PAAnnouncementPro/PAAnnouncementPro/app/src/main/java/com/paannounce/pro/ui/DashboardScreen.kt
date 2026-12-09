@@ -120,7 +120,7 @@ fun DashboardScreen(vm: PaViewModel) {
             Icon(Icons.Filled.VolumeUp, contentDescription = "Volume", modifier = Modifier.size(32.dp))
             Slider(
                 value = vm.volume,
-                onValueChange = { vm.setVolume(it) },
+                onValueChange = { vm.changeVolume(it) },
                 modifier = Modifier.weight(1f).padding(horizontal = 8.dp)
             )
             Text("${(vm.volume * 100).roundToInt()}%", fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
