@@ -123,7 +123,7 @@ fun SettingsScreen(vm: PaViewModel) {
             value = vm.volume,
             range = 0f..1f,
             valueText = "${(vm.volume * 100).roundToInt()}%"
-        ) { v -> vm.setVolume(v) }
+        ) { v -> vm.changeVolume(v) }
 
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text("Dark mode", modifier = Modifier.weight(1f), fontSize = 16.sp)
